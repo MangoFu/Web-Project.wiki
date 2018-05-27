@@ -71,6 +71,8 @@ Linux + Apache2 + Mysql + php
 
 (5).添加/修改友情链接  
 
+(6).审批文章
+
 
 
 
