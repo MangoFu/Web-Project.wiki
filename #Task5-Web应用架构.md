@@ -32,6 +32,7 @@ admin_*也就是变量往html模版发送变量，管理博客的内容，包括
 一个admin类和一个welcome类，也就是在controller进行数据库连的时候使用它们
 
 + model层：
+
 应用程序中用于处理应用程序数据逻辑的部分，进行数据连接，操作，等等。
 
 ![web02.png](https://i.loli.net/2018/06/07/5b1817890cc23.png)
