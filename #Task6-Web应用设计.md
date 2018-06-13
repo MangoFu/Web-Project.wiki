@@ -2,6 +2,8 @@
 ## 前台内容介绍
 ![前台1](https://github.com/MangoFu/Web-Project/blob/JoyMYZ-patch-1/1.gif)
 
+
+
 本应用前台的URL地址
 http://118.89.217.55/small/index.php
 
